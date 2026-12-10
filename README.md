@@ -1,5 +1,5 @@
-[aguslr/docker-dropbear-backup][1]
-==================================
+[podapod/dropbear-backup][1]
+============================
 
 [![docker-pulls](https://img.shields.io/docker/pulls/aguslr/dropbear-backup)](https://hub.docker.com/r/aguslr/dropbear-backup) [![image-size](https://img.shields.io/docker/image-size/aguslr/dropbear-backup/latest)](https://hub.docker.com/r/aguslr/dropbear-backup)
 
@@ -65,15 +65,15 @@ Instead of pulling the image from a remote repository, you can build it locally:
 
 1. Clone the repository:
 
-       git clone https://github.com/aguslr/docker-dropbear-backup.git
+       git clone https://github.com/podapod/dropbear-backup.git
 
 2. Change into the newly created directory and use `docker-compose` to build and
    launch the container:
 
-       cd docker-dropbear-backup && docker-compose up --build -d
+       cd dropbear-backup && docker-compose up --build -d
 
 
-[1]: https://github.com/aguslr/docker-dropbear-backup
+[1]: https://github.com/podapod/dropbear-backup
 [2]: https://matt.ucc.asn.au/dropbear/dropbear.html
 [3]: https://borgbackup.org/
 [4]: https://rsync.samba.org/
